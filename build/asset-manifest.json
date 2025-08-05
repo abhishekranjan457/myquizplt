@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/abhiquiz/static/css/main.9c525a7b.css",
+    "main.js": "/abhiquiz/static/js/main.6e34dcc4.js",
+    "index.html": "/abhiquiz/index.html",
+    "main.9c525a7b.css.map": "/abhiquiz/static/css/main.9c525a7b.css.map",
+    "main.6e34dcc4.js.map": "/abhiquiz/static/js/main.6e34dcc4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9c525a7b.css",
+    "static/js/main.6e34dcc4.js"
+  ]
+}
