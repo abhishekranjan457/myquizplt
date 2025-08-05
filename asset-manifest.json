@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/abhishekranjan457/myquizplt.git/static/css/main.9c525a7b.css",
+    "main.js": "/abhishekranjan457/myquizplt.git/static/js/main.30165e70.js",
+    "index.html": "/abhishekranjan457/myquizplt.git/index.html",
+    "main.9c525a7b.css.map": "/abhishekranjan457/myquizplt.git/static/css/main.9c525a7b.css.map",
+    "main.30165e70.js.map": "/abhishekranjan457/myquizplt.git/static/js/main.30165e70.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9c525a7b.css",
+    "static/js/main.30165e70.js"
+  ]
+}
